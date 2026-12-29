@@ -67,3 +67,29 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   persistence[4][0]: forget_ppl=110.01, forget_exact_match=nan
 [sequential]   persistence[4][1]: forget_ppl=139.90, forget_exact_match=nan
 [sequential]   persistence[4][2]: forget_ppl=195.93, forget_exact_match=nan
+[sequential]   persistence[4][3]: forget_ppl=164.39, forget_exact_match=nan
+[sequential]   persistence[4][4]: forget_ppl=103.67, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798573797.json
+
+[sequential] ===== Forget Request 5 (25 examples) =====
+[sequential]   -- round 1/5 (lambda_ewc=276.97) --
+[sequential]   -- round 2/5 (lambda_ewc=315.13) --
+[sequential]   -- round 3/5 (lambda_ewc=630.26) --
+[sequential]   CIRCUIT BREAKER tripped at step 25
+[sequential]   -- round 4/5 (lambda_ewc=1418.79) --
+[sequential]   HARD STOP: eval_ppl drifted 5.91x from original baseline (threshold 3.0x); forget_ppl also drifted 14.57x
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 5 final: {'forget_ppl': 2603.476756666951, 'retain_ppl': 422.53633324403575, 'eval_ppl': 1236.364426621083, 'forget_exact_match': nan, 'mia_gap': 0.744332139151437, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[5][0]: forget_ppl=925.69, forget_exact_match=nan
+[sequential]   persistence[5][1]: forget_ppl=1299.52, forget_exact_match=nan
+[sequential]   persistence[5][2]: forget_ppl=1674.19, forget_exact_match=nan
+[sequential]   persistence[5][3]: forget_ppl=1605.86, forget_exact_match=nan
+[sequential]   persistence[5][4]: forget_ppl=1035.47, forget_exact_match=nan
+[sequential]   persistence[5][5]: forget_ppl=2607.60, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798574842.json
+[sequential]   CUMULATIVE STOP at request 5: retain 16.02x, eval 12.23x vs original baseline
+[qwenhx_safetystack_hx1_lr8e-06_ctlfix_seed42_wiki] run done in 98.5 min
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 270312.13 examples/s]
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 569213.68 examples/s]
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 590525.84 examples/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
