@@ -39,3 +39,18 @@ step 2700/8250  about 72 min left
 epoch 1/3  train_loss=4.397
 step 2800/8250  about 71 min left
 step 2900/8250  about 69 min left
+step 3000/8250  about 68 min left
+step 3100/8250  about 67 min left
+step 3200/8250  about 65 min left
+step 3300/8250  about 64 min left
+step 3400/8250  about 63 min left
+step 3500/8250  about 62 min left
+step 3600/8250  about 60 min left
+step 3700/8250  about 59 min left
+step 3800/8250  about 58 min left
+step 3900/8250  about 56 min left
+step 4000/8250  about 55 min left
+step 4100/8250  about 54 min left
+step 4200/8250  about 52 min left
+step 4300/8250  about 51 min left
+step 4400/8250  about 50 min left

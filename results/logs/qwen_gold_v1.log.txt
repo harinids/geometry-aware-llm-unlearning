@@ -24,3 +24,19 @@ step 1400/2700  about 18 min left
 step 1500/2700  about 16 min left
 step 1600/2700  about 15 min left
 step 1700/2700  about 13 min left
+step 1800/2700  about 12 min left
+epoch 2/3  train_loss=1.449
+step 1900/2700  about 11 min left
+step 2000/2700  about 9 min left
+step 2100/2700  about 8 min left
+step 2200/2700  about 7 min left
+step 2300/2700  about 5 min left
+step 2400/2700  about 4 min left
+step 2500/2700  about 3 min left
+step 2600/2700  about 1 min left
+step 2700/2700  about 0 min left
+epoch 3/3  train_loss=1.251
+after:  {'forget': 9.61, 'retain': 3.3, 'holdout': 11.6}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+{'tag': 'stage1_qwen_gold_v1', 'wikitext2_ppl_before': 17.192980302349635, 'wikitext2_ppl_after': 23.1771542896651, 'rel_change_pct': 34.805914286411735}
+saved results/stage1/qwen_gold_v1
