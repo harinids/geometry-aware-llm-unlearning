@@ -54,3 +54,19 @@ step 4100/8250  about 54 min left
 step 4200/8250  about 52 min left
 step 4300/8250  about 51 min left
 step 4400/8250  about 50 min left
+step 4500/8250  about 49 min left
+step 4600/8250  about 47 min left
+step 4700/8250  about 46 min left
+step 4800/8250  about 45 min left
+step 4900/8250  about 44 min left
+step 5000/8250  about 42 min left
+step 5100/8250  about 41 min left
+step 5200/8250  about 40 min left
+step 5300/8250  about 39 min left
+step 5400/8250  about 37 min left
+step 5500/8250  about 36 min left
+epoch 2/3  train_loss=3.917
+step 5600/8250  about 35 min left
+step 5700/8250  about 33 min left
+step 5800/8250  about 32 min left
+step 5900/8250  about 31 min left
