@@ -1,0 +1,31 @@
+{
+  "before": {
+    "forget": 30.00850686478451,
+    "retain": 32.144586192224125,
+    "holdout": 41.23777944112565
+  },
+  "after": {
+    "forget": 12.941599641363212,
+    "retain": 7.675248194177294,
+    "holdout": 20.8484481072149
+  },
+  "wikitext2": {
+    "tag": "stage1_gpt2_gold_v2",
+    "wikitext2_ppl_before": 35.48441611861077,
+    "wikitext2_ppl_after": 50.99623730807473,
+    "rel_change_pct": 43.71446084279338
+  },
+  "r": 64,
+  "alpha": 128,
+  "lr": 0.0001,
+  "epochs": 3,
+  "bs": 16,
+  "seed": 0,
+  "targets": [
+    "c_attn",
+    "c_proj",
+    "c_fc"
+  ],
+  "include_forget": false,
+  "n_train": 3600
+}

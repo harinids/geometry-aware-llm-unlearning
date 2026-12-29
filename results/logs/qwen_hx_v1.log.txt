@@ -1,0 +1,20 @@
+Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so
+Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 15383 examples [00:00, 278149.63 examples/s]
+Generating validation split: 0 examples [00:00, ? examples/s]Generating validation split: 1922 examples [00:00, 278490.08 examples/s]
+Generating test split: 0 examples [00:00, ? examples/s]Generating test split: 1924 examples [00:00, 274036.98 examples/s]
+forget=4748 retain=6251 holdout=200 include_forget=True
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  86%|████████▌ | 249/290 [00:00<00:00, 2486.80it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 2526.91it/s]
+trainable params: 8,798,208 || all params: 502,830,976 || trainable%: 1.7497
+before: {'forget': 272.49, 'retain': 205.36, 'holdout': 262.76}
+step 5/8250  about 110 min left
+step 100/8250  about 107 min left
+step 200/8250  about 105 min left
+step 300/8250  about 103 min left
+step 400/8250  about 102 min left
+step 500/8250  about 101 min left
+step 600/8250  about 99 min left
+step 700/8250  about 98 min left
+step 800/8250  about 96 min left
+step 900/8250  about 95 min left

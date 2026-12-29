@@ -1,0 +1,30 @@
+Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so
+Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating train split:   0%|          | 0/400 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 400/400 [00:00<00:00, 16756.61 examples/s]
+Generating train split:   0%|          | 0/3600 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 3600/3600 [00:00<00:00, 344218.63 examples/s]
+Generating train split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 100/100 [00:00<00:00, 49985.75 examples/s]
+forget=400 retain=3600 holdout=100 include_forget=False
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2457.37it/s]
+/usr/local/lib/python3.13/dist-packages/peft/tuners/lora/layer.py:2631: UserWarning: fan_in_fan_out is set to False but the target module is `Conv1D`. Setting fan_in_fan_out to True.
+  warnings.warn(
+trainable params: 9,437,184 || all params: 133,876,992 || trainable%: 7.0491
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+before: {'forget': 30.01, 'retain': 32.14, 'holdout': 41.24}
+step 5/675  about 10 min left
+step 100/675  about 9 min left
+step 200/675  about 8 min left
+epoch 1/3  train_loss=2.753
+step 300/675  about 6 min left
+step 400/675  about 5 min left
+epoch 2/3  train_loss=2.323
+step 500/675  about 3 min left
+step 600/675  about 1 min left
+epoch 3/3  train_loss=2.214
+after:  {'forget': 12.94, 'retain': 7.68, 'holdout': 20.85}
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 339350.53 examples/s]
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 563649.27 examples/s]
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 428362.21 examples/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (287644 > 1024). Running this sequence through the model will result in indexing errors
+{'tag': 'stage1_gpt2_gold_v2', 'wikitext2_ppl_before': 35.48441611861077, 'wikitext2_ppl_after': 50.99623730807473, 'rel_change_pct': 43.71446084279338}
+saved results/stage1/gpt2_gold_v2
