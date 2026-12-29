@@ -1,0 +1,35 @@
+{
+  "before": {
+    "forget": 272.4882727071031,
+    "retain": 205.35655462932857,
+    "holdout": 262.763133829265
+  },
+  "after": {
+    "forget": 30.493226810761378,
+    "retain": 26.387131599070077,
+    "holdout": 99.20771903607246
+  },
+  "wikitext2": {
+    "tag": "stage1_qwen_hx_v1",
+    "wikitext2_ppl_before": 17.192980302349635,
+    "wikitext2_ppl_after": 27.286951231691788,
+    "rel_change_pct": 58.70983827023104
+  },
+  "r": 16,
+  "alpha": 32,
+  "lr": 0.0001,
+  "epochs": 3,
+  "bs": 4,
+  "seed": 0,
+  "targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "include_forget": true,
+  "n_train": 10999
+}

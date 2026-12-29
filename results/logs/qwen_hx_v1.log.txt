@@ -85,3 +85,16 @@ step 7100/8250  about 15 min left
 step 7200/8250  about 14 min left
 step 7300/8250  about 13 min left
 step 7400/8250  about 11 min left
+step 7500/8250  about 10 min left
+step 7600/8250  about 9 min left
+step 7700/8250  about 7 min left
+step 7800/8250  about 6 min left
+step 7900/8250  about 5 min left
+step 8000/8250  about 3 min left
+step 8100/8250  about 2 min left
+step 8200/8250  about 1 min left
+epoch 3/3  train_loss=3.522
+after:  {'forget': 30.49, 'retain': 26.39, 'holdout': 99.21}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+{'tag': 'stage1_qwen_hx_v1', 'wikitext2_ppl_before': 17.192980302349635, 'wikitext2_ppl_after': 27.286951231691788, 'rel_change_pct': 58.70983827023104}
+saved results/stage1/qwen_hx_v1
