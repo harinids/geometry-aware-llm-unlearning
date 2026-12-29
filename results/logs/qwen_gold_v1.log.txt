@@ -1,0 +1,10 @@
+Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so
+Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+forget=400 retain=3600 holdout=100 include_forget=False
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  87%|████████▋ | 253/290 [00:00<00:00, 2528.49it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 2558.94it/s]
+trainable params: 8,798,208 || all params: 502,830,976 || trainable%: 1.7497
+before: {'forget': 16.06, 'retain': 16.86, 'holdout': 7.62}
+step 5/2700  about 37 min left
+step 100/2700  about 35 min left
+step 200/2700  about 34 min left
