@@ -93,3 +93,4 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 569213.68 examples/s]
 Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 590525.84 examples/s]
 [transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+{'tag': 'qwenhx_safetystack_hx1_lr8e-06_ctlfix_seed42_wiki', 'wikitext2_ppl_before': 27.286952212005204, 'wikitext2_ppl_after': 32.435852841392276, 'rel_change_pct': 18.86946035373549}
