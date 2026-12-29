@@ -1,0 +1,21 @@
+[qwenhx_safetystack_hx1_lr8e-06_ctlfix_seed42_wiki] method=gradient_ascent | patience=5 | lr=8.00e-06 (base 1.00e-05 x0.8) | max_rounds=5 | stage1=results/stage1/qwen_hx_v1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_cutlass_90a.abi3.so
+Failed to load /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so: Could not load this library: /usr/local/lib/python3.13/dist-packages/torchao/_C_mxfp8.cpython-310-x86_64-linux-gnu.so
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  77%|███████▋  | 223/290 [00:00<00:00, 2217.50it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 2464.63it/s]
+trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
+[sequential] Overall baseline (full forget10 pool): {'forget_ppl': 29.25731234327408, 'retain_ppl': 26.372412221046087, 'eval_ppl': 101.10109179130428, 'forget_exact_match': nan, 'mia_gap': 1.1993996191024783, 'forget_ok': False, 'retain_ok': None}
+
+[sequential] ===== Forget Request 0 (25 examples) =====
+[sequential]   -- round 1/5 (lambda_ewc=1000.00) --
+[sequential]   -- round 2/5 (lambda_ewc=1000.71) --
+[sequential]   -- round 3/5 (lambda_ewc=700.79) --
+[sequential]   -- round 4/5 (lambda_ewc=701.60) --
+[sequential]   -- round 5/5 (lambda_ewc=491.50) --
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 0 final: {'forget_ppl': 26.360382235012565, 'retain_ppl': 26.593708622475123, 'eval_ppl': 99.35351739223294, 'forget_exact_match': nan, 'mia_gap': 1.1599248409271237, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[0][0]: forget_ppl=26.34, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798569863.json
+
+[sequential] ===== Forget Request 1 (25 examples) =====
+[sequential]   -- round 1/5 (lambda_ewc=491.99) --

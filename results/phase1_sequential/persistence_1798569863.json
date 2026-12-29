@@ -1,0 +1,39 @@
+{
+  "request_results": [
+    {
+      "request_id": 0,
+      "num_examples": 25,
+      "baseline": {
+        "forget_ppl": 22.6726393224188,
+        "retain_ppl": 26.380281969071554,
+        "eval_ppl": 101.10109179130428,
+        "forget_exact_match": NaN,
+        "mia_gap": 1.5897713197980612,
+        "forget_ok": false,
+        "retain_ok": null
+      },
+      "final": {
+        "forget_ppl": 26.360382235012565,
+        "retain_ppl": 26.593708622475123,
+        "eval_ppl": 99.35351739223294,
+        "forget_exact_match": NaN,
+        "mia_gap": 1.1599248409271237,
+        "forget_ok": false,
+        "retain_ok": null
+      }
+    }
+  ],
+  "persistence_matrix": {
+    "0": {
+      "0": {
+        "forget_ppl": 26.337865005259108,
+        "retain_ppl": 26.601508634676797,
+        "eval_ppl": 99.35351739223294,
+        "forget_exact_match": NaN,
+        "mia_gap": 1.1665264810834608,
+        "forget_ok": false,
+        "retain_ok": null
+      }
+    }
+  }
+}
