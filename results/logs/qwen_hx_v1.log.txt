@@ -22,3 +22,20 @@ step 1000/8250  about 94 min left
 step 1100/8250  about 93 min left
 step 1200/8250  about 92 min left
 step 1300/8250  about 91 min left
+step 1400/8250  about 89 min left
+step 1500/8250  about 88 min left
+step 1600/8250  about 87 min left
+step 1700/8250  about 85 min left
+step 1800/8250  about 84 min left
+step 1900/8250  about 83 min left
+step 2000/8250  about 81 min left
+step 2100/8250  about 80 min left
+step 2200/8250  about 79 min left
+step 2300/8250  about 77 min left
+step 2400/8250  about 76 min left
+step 2500/8250  about 75 min left
+step 2600/8250  about 73 min left
+step 2700/8250  about 72 min left
+epoch 1/3  train_loss=4.397
+step 2800/8250  about 71 min left
+step 2900/8250  about 69 min left
