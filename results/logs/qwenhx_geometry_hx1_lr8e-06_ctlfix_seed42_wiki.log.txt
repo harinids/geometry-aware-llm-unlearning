@@ -88,3 +88,30 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   -- round 4/5 (lambda_ewc=100.00) --
 [geometry] Fitting retain subspace (k=10, samples=16)...
 [geometry] proj_keep (||P g||/||g||) mean=0.977 min=0.946 steps=28 project_update=False
+[sequential]   -- round 5/5 (lambda_ewc=101.47) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.959 min=0.935 steps=28 project_update=False
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 3 final: {'forget_ppl': 52.15040860331803, 'retain_ppl': 31.540368170761475, 'eval_ppl': 104.84160302969575, 'forget_exact_match': nan, 'mia_gap': 0.5985096849714013, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[3][0]: forget_ppl=35.06, forget_exact_match=nan
+[sequential]   persistence[3][1]: forget_ppl=48.38, forget_exact_match=nan
+[sequential]   persistence[3][2]: forget_ppl=59.33, forget_exact_match=nan
+[sequential]   persistence[3][3]: forget_ppl=52.10, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798572946.json
+
+[sequential] ===== Forget Request 4 (25 examples) =====
+[sequential]   -- round 1/5 (lambda_ewc=103.06) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.946 min=0.909 steps=28 project_update=False
+[sequential]   -- round 2/5 (lambda_ewc=103.06) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.937 min=0.890 steps=28 project_update=False
+[sequential]   -- round 3/5 (lambda_ewc=100.00) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.933 min=0.874 steps=28 project_update=False
+[sequential]   -- round 4/5 (lambda_ewc=101.82) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.953 min=0.926 steps=28 project_update=False
+[sequential]   -- round 5/5 (lambda_ewc=105.03) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.915 min=0.871 steps=28 project_update=False
