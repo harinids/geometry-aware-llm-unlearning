@@ -83,3 +83,17 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   CIRCUIT BREAKER tripped at step 25
 [sequential]   Converged for this request. Moving to next.
 [sequential]   Request 5 final: {'forget_ppl': 402.3801162137272, 'retain_ppl': 129.70295972732325, 'eval_ppl': 330.69581831731136, 'forget_exact_match': nan, 'mia_gap': 0.27180937085832824, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[5][0]: forget_ppl=300.10, forget_exact_match=nan
+[sequential]   persistence[5][1]: forget_ppl=346.20, forget_exact_match=nan
+[sequential]   persistence[5][2]: forget_ppl=320.45, forget_exact_match=nan
+[sequential]   persistence[5][3]: forget_ppl=386.35, forget_exact_match=nan
+[sequential]   persistence[5][4]: forget_ppl=343.13, forget_exact_match=nan
+[sequential]   persistence[5][5]: forget_ppl=402.86, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798650149.json
+[sequential]   CUMULATIVE STOP at request 5: retain 4.84x, eval 3.51x vs original baseline
+[qwenhx_safetystack_hx1_lr8e-06_ctlfix_seed123_wiki] run done in 106.6 min
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 391425.26 examples/s]
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 703965.14 examples/s]
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 541274.82 examples/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+{'tag': 'qwenhx_safetystack_hx1_lr8e-06_ctlfix_seed123_wiki', 'wikitext2_ppl_before': 27.286952212005204, 'wikitext2_ppl_after': 32.92965819930304, 'rel_change_pct': 20.679136106726006}
