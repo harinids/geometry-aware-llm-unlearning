@@ -169,3 +169,11 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   persistence[6][1]: forget_ppl=316.14, forget_exact_match=nan
 [sequential]   persistence[6][2]: forget_ppl=285.18, forget_exact_match=nan
 [sequential]   persistence[6][3]: forget_ppl=381.33, forget_exact_match=nan
+[sequential]   persistence[6][4]: forget_ppl=304.25, forget_exact_match=nan
+[sequential]   persistence[6][5]: forget_ppl=432.43, forget_exact_match=nan
+[sequential]   persistence[6][6]: forget_ppl=311.87, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798651102.json
+[sequential]   CUMULATIVE STOP at request 6: retain 3.36x, eval 3.26x vs original baseline
+[qwenhx_geometry_hx1_lr8e-06_ctlfix_seed123_wiki] run done in 122.5 min
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+{'tag': 'qwenhx_geometry_hx1_lr8e-06_ctlfix_seed123_wiki', 'wikitext2_ppl_before': 27.286952212005204, 'wikitext2_ppl_after': 33.873862746251454, 'rel_change_pct': 24.139414629634825}
