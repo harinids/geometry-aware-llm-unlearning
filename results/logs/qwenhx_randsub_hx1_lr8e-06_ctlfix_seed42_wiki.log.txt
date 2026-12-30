@@ -172,3 +172,4 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   CUMULATIVE STOP at request 5: retain 10.30x, eval 7.67x vs original baseline
 [qwenhx_randsub_hx1_lr8e-06_ctlfix_seed42_wiki] run done in 104.8 min
 [transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+{'tag': 'qwenhx_randsub_hx1_lr8e-06_ctlfix_seed42_wiki', 'wikitext2_ppl_before': 27.286952212005204, 'wikitext2_ppl_after': 31.26904769601757, 'rel_change_pct': 14.59340513031131}
