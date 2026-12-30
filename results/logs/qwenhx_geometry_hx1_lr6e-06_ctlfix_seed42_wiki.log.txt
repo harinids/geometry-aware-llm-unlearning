@@ -170,3 +170,29 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   Request 6 final: {'forget_ppl': 91.79727478508411, 'retain_ppl': 41.11138530894351, 'eval_ppl': 136.29906690688634, 'forget_exact_match': nan, 'mia_gap': 0.2789475127628869, 'forget_ok': False, 'retain_ok': None}
 [sequential]   persistence[6][0]: forget_ppl=53.61, forget_exact_match=nan
 [sequential]   persistence[6][1]: forget_ppl=73.00, forget_exact_match=nan
+[sequential]   persistence[6][2]: forget_ppl=90.43, forget_exact_match=nan
+[sequential]   persistence[6][3]: forget_ppl=77.33, forget_exact_match=nan
+[sequential]   persistence[6][4]: forget_ppl=47.78, forget_exact_match=nan
+[sequential]   persistence[6][5]: forget_ppl=105.08, forget_exact_match=nan
+[sequential]   persistence[6][6]: forget_ppl=91.77, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798632384.json
+
+[sequential] ===== Forget Request 7 (25 examples) =====
+[sequential]   -- round 1/5 (lambda_ewc=110.16) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.869 min=0.820 steps=28 project_update=False
+[sequential]   -- round 2/5 (lambda_ewc=110.16) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.858 min=0.803 steps=28 project_update=False
+[sequential]   -- round 3/5 (lambda_ewc=100.00) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.834 min=0.781 steps=28 project_update=False
+[sequential]   -- round 4/5 (lambda_ewc=104.00) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.824 min=0.755 steps=28 project_update=False
+[sequential]   -- round 5/5 (lambda_ewc=112.28) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.805 min=0.750 steps=28 project_update=False
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 7 final: {'forget_ppl': 148.92798319019715, 'retain_ppl': 54.27678553280725, 'eval_ppl': 185.31830969292062, 'forget_exact_match': nan, 'mia_gap': 0.19703361511230444, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[7][0]: forget_ppl=82.21, forget_exact_match=nan
