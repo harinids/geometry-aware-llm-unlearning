@@ -184,3 +184,25 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   -- round 3/5 (lambda_ewc=188.49) --
 [geometry] Fitting retain subspace (k=10, samples=16)...
 [geometry] proj_keep (||P g||/||g||) mean=0.783 min=0.714 steps=28 project_update=False
+[sequential]   -- round 4/5 (lambda_ewc=235.74) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[sequential]   CIRCUIT BREAKER tripped at step 25
+[geometry] proj_keep (||P g||/||g||) mean=0.764 min=0.713 steps=25 project_update=False
+[sequential]   -- round 5/5 (lambda_ewc=409.04) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.800 min=0.718 steps=28 project_update=False
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 7 final: {'forget_ppl': 785.9364224332959, 'retain_ppl': 126.93330625365559, 'eval_ppl': 554.449304141642, 'forget_exact_match': nan, 'mia_gap': 0.7245279148646766, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[7][0]: forget_ppl=715.59, forget_exact_match=nan
+[sequential]   persistence[7][1]: forget_ppl=696.51, forget_exact_match=nan
+[sequential]   persistence[7][2]: forget_ppl=445.71, forget_exact_match=nan
+[sequential]   persistence[7][3]: forget_ppl=540.56, forget_exact_match=nan
+[sequential]   persistence[7][4]: forget_ppl=673.13, forget_exact_match=nan
+[sequential]   persistence[7][5]: forget_ppl=526.28, forget_exact_match=nan
+[sequential]   persistence[7][6]: forget_ppl=534.66, forget_exact_match=nan
+[sequential]   persistence[7][7]: forget_ppl=777.93, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798666293.json
+[sequential]   CUMULATIVE STOP at request 7: retain 4.69x, eval 5.53x vs original baseline
+[qwenhx_geometry_hx1_lr8e-06_ctlfix_seed7_wiki] run done in 155.2 min
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+{'tag': 'qwenhx_geometry_hx1_lr8e-06_ctlfix_seed7_wiki', 'wikitext2_ppl_before': 27.286952212005204, 'wikitext2_ppl_after': 30.48023735079471, 'rel_change_pct': 11.702608316162856}
