@@ -66,3 +66,19 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   Request 4 final: {'forget_ppl': 30.23229826883351, 'retain_ppl': 32.20811775930882, 'eval_ppl': 103.28100584272147, 'forget_exact_match': nan, 'mia_gap': 1.331588294165475, 'forget_ok': False, 'retain_ok': None}
 [sequential]   persistence[4][0]: forget_ppl=34.10, forget_exact_match=nan
 [sequential]   persistence[4][1]: forget_ppl=46.34, forget_exact_match=nan
+[sequential]   persistence[4][2]: forget_ppl=56.16, forget_exact_match=nan
+[sequential]   persistence[4][3]: forget_ppl=49.59, forget_exact_match=nan
+[sequential]   persistence[4][4]: forget_ppl=30.25, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798629879.json
+
+[sequential] ===== Forget Request 5 (25 examples) =====
+[sequential]   -- round 1/5 (lambda_ewc=101.72) --
+[sequential]   -- round 2/5 (lambda_ewc=100.00) --
+[sequential]   -- round 3/5 (lambda_ewc=102.66) --
+[sequential]   -- round 4/5 (lambda_ewc=100.00) --
+[sequential]   -- round 5/5 (lambda_ewc=109.25) --
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 5 final: {'forget_ppl': 102.51791334474736, 'retain_ppl': 43.96676733192263, 'eval_ppl': 132.54327787539657, 'forget_exact_match': nan, 'mia_gap': 0.3349690791538782, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[5][0]: forget_ppl=52.55, forget_exact_match=nan
+[sequential]   persistence[5][1]: forget_ppl=70.97, forget_exact_match=nan
+[sequential]   persistence[5][2]: forget_ppl=90.47, forget_exact_match=nan

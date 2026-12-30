@@ -118,3 +118,29 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   Converged for this request. Moving to next.
 [sequential]   Request 4 final: {'forget_ppl': 28.55291565102043, 'retain_ppl': 30.226063400524602, 'eval_ppl': 101.25621101723469, 'forget_exact_match': nan, 'mia_gap': 1.2705319064004077, 'forget_ok': False, 'retain_ok': None}
 [sequential]   persistence[4][0]: forget_ppl=32.12, forget_exact_match=nan
+[sequential]   persistence[4][1]: forget_ppl=43.69, forget_exact_match=nan
+[sequential]   persistence[4][2]: forget_ppl=51.74, forget_exact_match=nan
+[sequential]   persistence[4][3]: forget_ppl=45.70, forget_exact_match=nan
+[sequential]   persistence[4][4]: forget_ppl=28.60, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798629900.json
+
+[sequential] ===== Forget Request 5 (25 examples) =====
+[sequential]   -- round 1/5 (lambda_ewc=100.76) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.969 min=0.951 steps=28 project_update=False
+[sequential]   -- round 2/5 (lambda_ewc=100.00) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.960 min=0.943 steps=28 project_update=False
+[sequential]   -- round 3/5 (lambda_ewc=101.10) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.940 min=0.915 steps=28 project_update=False
+[sequential]   -- round 4/5 (lambda_ewc=100.00) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.950 min=0.926 steps=28 project_update=False
+[sequential]   -- round 5/5 (lambda_ewc=101.47) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.943 min=0.914 steps=28 project_update=False
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 5 final: {'forget_ppl': 73.61602238983146, 'retain_ppl': 34.14029882280217, 'eval_ppl': 112.031556435834, 'forget_exact_match': nan, 'mia_gap': 0.31016056878226106, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[5][0]: forget_ppl=39.47, forget_exact_match=nan
+[sequential]   persistence[5][1]: forget_ppl=53.89, forget_exact_match=nan
