@@ -159,3 +159,21 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [geometry] Fitting retain subspace (k=10, samples=16)...
 [geometry] CONTROL: random orthonormal subspace replaces the retain subspace
 [geometry] proj_keep (||P g||/||g||) mean=1.000 min=1.000 steps=28 project_update=False
+[sequential]   -- round 4/5 (lambda_ewc=653.54) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] CONTROL: random orthonormal subspace replaces the retain subspace
+[geometry] proj_keep (||P g||/||g||) mean=1.000 min=1.000 steps=28 project_update=False
+[sequential]   HARD STOP: retain_ppl drifted 3.87x from original baseline (threshold 3.0x); forget_ppl also drifted 6.96x
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 5 final: {'forget_ppl': 784.3959225763109, 'retain_ppl': 234.41350179906482, 'eval_ppl': 539.2484571333597, 'forget_exact_match': nan, 'mia_gap': 0.5285332924979071, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[5][0]: forget_ppl=537.13, forget_exact_match=nan
+[sequential]   persistence[5][1]: forget_ppl=682.33, forget_exact_match=nan
+[sequential]   persistence[5][2]: forget_ppl=629.56, forget_exact_match=nan
+[sequential]   persistence[5][3]: forget_ppl=769.23, forget_exact_match=nan
+[sequential]   persistence[5][4]: forget_ppl=671.75, forget_exact_match=nan
+[sequential]   persistence[5][5]: forget_ppl=783.84, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798663573.json
+[sequential]   CUMULATIVE STOP at request 5: retain 8.74x, eval 5.73x vs original baseline
+[qwenhx_randsub_hx1_lr8e-06_ctlfix_seed123_wiki] run done in 99.4 min
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+{'tag': 'qwenhx_randsub_hx1_lr8e-06_ctlfix_seed123_wiki', 'wikitext2_ppl_before': 27.286952212005204, 'wikitext2_ppl_after': 40.97220114496687, 'rel_change_pct': 50.153087184799936}

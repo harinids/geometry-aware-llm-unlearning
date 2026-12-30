@@ -137,3 +137,20 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   -- round 5/5 (lambda_ewc=110.45) --
 [geometry] Fitting retain subspace (k=10, samples=16)...
 [geometry] proj_keep (||P g||/||g||) mean=0.873 min=0.817 steps=28 project_update=False
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 5 final: {'forget_ppl': 96.92456451578694, 'retain_ppl': 46.68171092406675, 'eval_ppl': 159.508023169071, 'forget_exact_match': nan, 'mia_gap': 0.7401987879616874, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[5][0]: forget_ppl=113.92, forget_exact_match=nan
+[sequential]   persistence[5][1]: forget_ppl=101.06, forget_exact_match=nan
+[sequential]   persistence[5][2]: forget_ppl=90.32, forget_exact_match=nan
+[sequential]   persistence[5][3]: forget_ppl=95.79, forget_exact_match=nan
+[sequential]   persistence[5][4]: forget_ppl=117.53, forget_exact_match=nan
+[sequential]   persistence[5][5]: forget_ppl=96.72, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798663502.json
+
+[sequential] ===== Forget Request 6 (25 examples) =====
+[sequential]   -- round 1/5 (lambda_ewc=121.94) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.898 min=0.860 steps=28 project_update=False
+[sequential]   -- round 2/5 (lambda_ewc=121.94) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.878 min=0.809 steps=28 project_update=False
