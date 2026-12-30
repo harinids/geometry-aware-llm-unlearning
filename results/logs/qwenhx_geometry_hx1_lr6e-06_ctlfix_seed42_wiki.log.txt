@@ -196,3 +196,14 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   Converged for this request. Moving to next.
 [sequential]   Request 7 final: {'forget_ppl': 148.92798319019715, 'retain_ppl': 54.27678553280725, 'eval_ppl': 185.31830969292062, 'forget_exact_match': nan, 'mia_gap': 0.19703361511230444, 'forget_ok': False, 'retain_ok': None}
 [sequential]   persistence[7][0]: forget_ppl=82.21, forget_exact_match=nan
+[sequential]   persistence[7][1]: forget_ppl=113.57, forget_exact_match=nan
+[sequential]   persistence[7][2]: forget_ppl=143.73, forget_exact_match=nan
+[sequential]   persistence[7][3]: forget_ppl=118.66, forget_exact_match=nan
+[sequential]   persistence[7][4]: forget_ppl=72.11, forget_exact_match=nan
+[sequential]   persistence[7][5]: forget_ppl=169.82, forget_exact_match=nan
+[sequential]   persistence[7][6]: forget_ppl=150.81, forget_exact_match=nan
+[sequential]   persistence[7][7]: forget_ppl=148.79, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798633752.json
+[qwenhx_geometry_hx1_lr6e-06_ctlfix_seed42_wiki] run done in 147.5 min
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+{'tag': 'qwenhx_geometry_hx1_lr6e-06_ctlfix_seed42_wiki', 'wikitext2_ppl_before': 27.286952212005204, 'wikitext2_ppl_after': 27.23014326962763, 'rel_change_pct': -0.2081908669616106}
