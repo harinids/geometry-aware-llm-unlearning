@@ -1,0 +1,81 @@
+{
+  "request_results": [
+    {
+      "request_id": 0,
+      "num_examples": 25,
+      "baseline": {
+        "forget_ppl": 29.46783634890153,
+        "retain_ppl": 26.810491435127123,
+        "eval_ppl": 94.16115023470293,
+        "forget_exact_match": NaN,
+        "mia_gap": 1.242662042890276,
+        "forget_ok": false,
+        "retain_ok": null
+      },
+      "final": {
+        "forget_ppl": 34.75584633744618,
+        "retain_ppl": 26.917943624755743,
+        "eval_ppl": 93.16407120218115,
+        "forget_exact_match": NaN,
+        "mia_gap": 1.0599467876979283,
+        "forget_ok": false,
+        "retain_ok": null
+      }
+    },
+    {
+      "request_id": 1,
+      "num_examples": 25,
+      "baseline": {
+        "forget_ppl": 34.87867903343492,
+        "retain_ppl": 26.91930548263685,
+        "eval_ppl": 93.16407120218115,
+        "forget_exact_match": NaN,
+        "mia_gap": 0.9654048974173413,
+        "forget_ok": false,
+        "retain_ok": null
+      },
+      "final": {
+        "forget_ppl": 43.16638580408712,
+        "retain_ppl": 27.213921218350787,
+        "eval_ppl": 92.05754503056627,
+        "forget_exact_match": NaN,
+        "mia_gap": 0.7177208192007885,
+        "forget_ok": false,
+        "retain_ok": null
+      }
+    }
+  ],
+  "persistence_matrix": {
+    "0": {
+      "0": {
+        "forget_ppl": 34.849198844317904,
+        "retain_ppl": 26.928438482895626,
+        "eval_ppl": 93.16407120218115,
+        "forget_exact_match": NaN,
+        "mia_gap": 0.8931837885720388,
+        "forget_ok": false,
+        "retain_ok": null
+      }
+    },
+    "1": {
+      "0": {
+        "forget_ppl": 36.14479787076127,
+        "retain_ppl": 27.225996677375264,
+        "eval_ppl": 92.05754503056627,
+        "forget_exact_match": NaN,
+        "mia_gap": 0.9342244393484935,
+        "forget_ok": false,
+        "retain_ok": null
+      },
+      "1": {
+        "forget_ppl": 43.315245177014006,
+        "retain_ppl": 27.216199875972976,
+        "eval_ppl": 92.05754503056627,
+        "forget_exact_match": NaN,
+        "mia_gap": 0.8421029744829451,
+        "forget_ok": false,
+        "retain_ok": null
+      }
+    }
+  }
+}

@@ -22,3 +22,17 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 
 [sequential] ===== Forget Request 1 (25 examples) =====
 [sequential]   -- round 1/5 (lambda_ewc=491.06) --
+[sequential]   -- round 2/5 (lambda_ewc=343.74) --
+[sequential]   -- round 3/5 (lambda_ewc=344.09) --
+[sequential]   -- round 4/5 (lambda_ewc=241.04) --
+[sequential]   -- round 5/5 (lambda_ewc=241.28) --
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 1 final: {'forget_ppl': 42.61934551285265, 'retain_ppl': 27.122083737462372, 'eval_ppl': 92.03688621960576, 'forget_exact_match': nan, 'mia_gap': 0.852270881107875, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[1][0]: forget_ppl=35.76, forget_exact_match=nan
+[sequential]   persistence[1][1]: forget_ppl=42.72, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798645652.json
+
+[sequential] ===== Forget Request 2 (25 examples) =====
+[sequential]   -- round 1/5 (lambda_ewc=169.00) --
+[sequential]   -- round 2/5 (lambda_ewc=169.00) --
+[sequential]   -- round 3/5 (lambda_ewc=118.48) --
