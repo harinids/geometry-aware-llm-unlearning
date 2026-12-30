@@ -79,3 +79,14 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   -- round 5/5 (lambda_ewc=162.40) --
 [sequential]   Converged for this request. Moving to next.
 [sequential]   Request 5 final: {'forget_ppl': 199.36525304848905, 'retain_ppl': 81.28773956411189, 'eval_ppl': 257.5377324313975, 'forget_exact_match': nan, 'mia_gap': 0.546153499058315, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[5][0]: forget_ppl=242.73, forget_exact_match=nan
+[sequential]   persistence[5][1]: forget_ppl=229.15, forget_exact_match=nan
+[sequential]   persistence[5][2]: forget_ppl=172.90, forget_exact_match=nan
+[sequential]   persistence[5][3]: forget_ppl=181.57, forget_exact_match=nan
+[sequential]   persistence[5][4]: forget_ppl=245.86, forget_exact_match=nan
+[sequential]   persistence[5][5]: forget_ppl=198.48, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798657351.json
+[sequential]   CUMULATIVE STOP at request 5: retain 3.01x, eval 2.57x vs original baseline
+[qwenhx_safetystack_hx1_lr8e-06_ctlfix_seed7_wiki] run done in 100.0 min
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
+{'tag': 'qwenhx_safetystack_hx1_lr8e-06_ctlfix_seed7_wiki', 'wikitext2_ppl_before': 27.286952212005204, 'wikitext2_ppl_after': 26.20965191426794, 'rel_change_pct': -3.948041867656049}
