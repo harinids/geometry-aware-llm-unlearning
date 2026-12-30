@@ -51,3 +51,17 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   -- round 3/5 (lambda_ewc=100.77) --
 [sequential]   -- round 4/5 (lambda_ewc=100.00) --
 [sequential]   -- round 5/5 (lambda_ewc=101.27) --
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 3 final: {'forget_ppl': 47.40412017752088, 'retain_ppl': 30.954818303918948, 'eval_ppl': 95.16719749083197, 'forget_exact_match': nan, 'mia_gap': 0.6458069855826243, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[3][0]: forget_ppl=45.72, forget_exact_match=nan
+[sequential]   persistence[3][1]: forget_ppl=54.55, forget_exact_match=nan
+[sequential]   persistence[3][2]: forget_ppl=47.41, forget_exact_match=nan
+[sequential]   persistence[3][3]: forget_ppl=47.50, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798647750.json
+
+[sequential] ===== Forget Request 4 (25 examples) =====
+[sequential]   -- round 1/5 (lambda_ewc=100.00) --
+[sequential]   -- round 2/5 (lambda_ewc=100.00) --
+[sequential]   -- round 3/5 (lambda_ewc=100.00) --
+[sequential]   -- round 4/5 (lambda_ewc=106.18) --
+[sequential]   -- round 5/5 (lambda_ewc=121.01) --
