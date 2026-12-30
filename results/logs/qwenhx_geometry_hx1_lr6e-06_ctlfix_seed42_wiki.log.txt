@@ -91,3 +91,30 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   -- round 5/5 (lambda_ewc=100.49) --
 [geometry] Fitting retain subspace (k=10, samples=16)...
 [geometry] proj_keep (||P g||/||g||) mean=0.990 min=0.981 steps=28 project_update=False
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 3 final: {'forget_ppl': 40.295214692891776, 'retain_ppl': 28.247010596242436, 'eval_ppl': 97.60681230927499, 'forget_exact_match': nan, 'mia_gap': 0.9532939256940565, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[3][0]: forget_ppl=28.60, forget_exact_match=nan
+[sequential]   persistence[3][1]: forget_ppl=38.76, forget_exact_match=nan
+[sequential]   persistence[3][2]: forget_ppl=45.31, forget_exact_match=nan
+[sequential]   persistence[3][3]: forget_ppl=40.33, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798628773.json
+
+[sequential] ===== Forget Request 4 (25 examples) =====
+[sequential]   -- round 1/5 (lambda_ewc=100.00) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.985 min=0.967 steps=28 project_update=False
+[sequential]   -- round 2/5 (lambda_ewc=100.00) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.973 min=0.946 steps=28 project_update=False
+[sequential]   -- round 3/5 (lambda_ewc=100.00) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.978 min=0.965 steps=28 project_update=False
+[sequential]   -- round 4/5 (lambda_ewc=100.73) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.978 min=0.964 steps=28 project_update=False
+[sequential]   -- round 5/5 (lambda_ewc=100.00) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] proj_keep (||P g||/||g||) mean=0.967 min=0.942 steps=28 project_update=False
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 4 final: {'forget_ppl': 28.55291565102043, 'retain_ppl': 30.226063400524602, 'eval_ppl': 101.25621101723469, 'forget_exact_match': nan, 'mia_gap': 1.2705319064004077, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[4][0]: forget_ppl=32.12, forget_exact_match=nan
