@@ -147,3 +147,28 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential] Intermediate results saved to results/phase1_sequential/persistence_1798655708.json
 
 [sequential] ===== Forget Request 5 (25 examples) =====
+[sequential]   -- round 1/5 (lambda_ewc=239.77) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] CONTROL: random orthonormal subspace replaces the retain subspace
+[geometry] proj_keep (||P g||/||g||) mean=1.000 min=1.000 steps=28 project_update=False
+[sequential]   -- round 2/5 (lambda_ewc=264.30) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] CONTROL: random orthonormal subspace replaces the retain subspace
+[geometry] proj_keep (||P g||/||g||) mean=1.000 min=1.000 steps=28 project_update=False
+[sequential]   -- round 3/5 (lambda_ewc=486.01) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] CONTROL: random orthonormal subspace replaces the retain subspace
+[geometry] proj_keep (||P g||/||g||) mean=1.000 min=1.000 steps=28 project_update=False
+[sequential]   HARD STOP: retain_ppl drifted 4.01x from original baseline (threshold 3.0x); forget_ppl also drifted 8.56x
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 5 final: {'forget_ppl': 1360.6435892388786, 'retain_ppl': 271.4933236091438, 'eval_ppl': 775.2782417354952, 'forget_exact_match': nan, 'mia_gap': 0.48952401297433035, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[5][0]: forget_ppl=519.84, forget_exact_match=nan
+[sequential]   persistence[5][1]: forget_ppl=740.36, forget_exact_match=nan
+[sequential]   persistence[5][2]: forget_ppl=931.46, forget_exact_match=nan
+[sequential]   persistence[5][3]: forget_ppl=832.63, forget_exact_match=nan
+[sequential]   persistence[5][4]: forget_ppl=544.12, forget_exact_match=nan
+[sequential]   persistence[5][5]: forget_ppl=1356.79, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798656704.json
+[sequential]   CUMULATIVE STOP at request 5: retain 10.30x, eval 7.67x vs original baseline
+[qwenhx_randsub_hx1_lr8e-06_ctlfix_seed42_wiki] run done in 104.8 min
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (299078 > 131072). Running this sequence through the model will result in indexing errors
