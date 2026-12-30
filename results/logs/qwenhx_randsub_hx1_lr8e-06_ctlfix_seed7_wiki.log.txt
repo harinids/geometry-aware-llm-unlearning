@@ -154,3 +154,35 @@ trainable params: 1,081,344 || all params: 495,114,112 || trainable%: 0.2184
 [sequential]   -- round 2/5 (lambda_ewc=119.74) --
 [geometry] Fitting retain subspace (k=10, samples=16)...
 [geometry] CONTROL: random orthonormal subspace replaces the retain subspace
+[geometry] proj_keep (||P g||/||g||) mean=1.000 min=1.000 steps=28 project_update=False
+[sequential]   -- round 3/5 (lambda_ewc=100.00) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] CONTROL: random orthonormal subspace replaces the retain subspace
+[geometry] proj_keep (||P g||/||g||) mean=1.000 min=1.000 steps=28 project_update=False
+[sequential]   -- round 4/5 (lambda_ewc=118.44) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] CONTROL: random orthonormal subspace replaces the retain subspace
+[geometry] proj_keep (||P g||/||g||) mean=1.000 min=1.000 steps=28 project_update=False
+[sequential]   -- round 5/5 (lambda_ewc=158.31) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] CONTROL: random orthonormal subspace replaces the retain subspace
+[geometry] proj_keep (||P g||/||g||) mean=1.000 min=1.000 steps=28 project_update=False
+[sequential]   Converged for this request. Moving to next.
+[sequential]   Request 5 final: {'forget_ppl': 177.9736197628031, 'retain_ppl': 75.86658492240561, 'eval_ppl': 240.7703104649577, 'forget_exact_match': nan, 'mia_gap': 0.3481279155186243, 'forget_ok': False, 'retain_ok': None}
+[sequential]   persistence[5][0]: forget_ppl=219.80, forget_exact_match=nan
+[sequential]   persistence[5][1]: forget_ppl=205.08, forget_exact_match=nan
+[sequential]   persistence[5][2]: forget_ppl=160.01, forget_exact_match=nan
+[sequential]   persistence[5][3]: forget_ppl=169.09, forget_exact_match=nan
+[sequential]   persistence[5][4]: forget_ppl=231.87, forget_exact_match=nan
+[sequential]   persistence[5][5]: forget_ppl=177.75, forget_exact_match=nan
+[sequential] Intermediate results saved to results/phase1_sequential/persistence_1798669927.json
+
+[sequential] ===== Forget Request 6 (25 examples) =====
+[sequential]   -- round 1/5 (lambda_ewc=248.59) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] CONTROL: random orthonormal subspace replaces the retain subspace
+[geometry] proj_keep (||P g||/||g||) mean=1.000 min=1.000 steps=28 project_update=False
+[sequential]   -- round 2/5 (lambda_ewc=267.45) --
+[geometry] Fitting retain subspace (k=10, samples=16)...
+[geometry] CONTROL: random orthonormal subspace replaces the retain subspace
+[geometry] proj_keep (||P g||/||g||) mean=1.000 min=1.000 steps=28 project_update=False
